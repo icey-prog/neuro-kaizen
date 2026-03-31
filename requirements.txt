@@ -1,0 +1,6 @@
+# Python backend dependencies (FastAPI / Neuro-Kaizen backend)
+# Uncomment and populate if deploying the Python backend alongside the frontend
+# fastapi>=0.110.0
+# uvicorn[standard]>=0.29.0
+# sqlmodel>=0.0.16
+# python-multipart>=0.0.9
